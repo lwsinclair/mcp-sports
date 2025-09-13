@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/reeeeemo-mcp-sports-badge.png)](https://mseep.ai/app/reeeeemo-mcp-sports)
+
 # Sports MCP Server
 [![MIT licensed][mit-badge]][mit-url]
 [![Python Version][python-badge]][python-url]
